@@ -198,6 +198,16 @@ Given: you've just fixed a Supabase RLS issue. Explain what was wrong and what y
 
 ---
 
+## Professionalism — Rescue Reports
+
+Smiths are expected to add a `RESCUE.md` to the client's repository on every completed job. This file documents what was broken, what was fixed, and how to verify it — providing the client with a clear audit trail and future developers with context.
+
+See [aismiths/rescue-report](https://github.com/aismiths/rescue-report) for the spec, template, and `npx rescue-report generate`.
+
+Failure to file a Rescue Report on a completed job is flagged in the Smith's quality score.
+
+---
+
 ## Disqualifying signals
 
 Any of the following results in automatic rejection regardless of score:
